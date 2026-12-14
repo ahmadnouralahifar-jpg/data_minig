@@ -1,0 +1,10 @@
+﻿segment,number_of_segments,min_letters,max_letters
+20_pages,31,2205,11022
+10_pages,61,2205,5511
+5_pages,121,2205,2756
+4_pages,151,2204,2205
+3_pages,202,552,1654
+2_pages,302,1102,1103
+1_page,604,551,552
+half_page,1208,275,276
+quarter_page,2416,137,138

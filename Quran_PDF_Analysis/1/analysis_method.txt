@@ -1,0 +1,8 @@
+﻿Normalization rules:
+- ة is converted to ه.
+- Alef variants أ إ آ ٱ are converted to ا.
+- ى is converted to ي.
+- ؤ and ئ are converted to ء.
+- Tatweel and Arabic combining marks are removed.
+- Page-based segments are equal-length page-equivalents, not actual printed page boundaries.
+- Final incomplete blocks are retained and their lengths are recorded separately.

@@ -1,0 +1,26 @@
+﻿NORMALIZATION
+- ة is converted to ه.
+- أ، إ، آ، ٱ are converted to ا.
+- ى is converted to ي.
+- ؤ and ئ are converted to ء.
+- Tatweel and Arabic combining marks are removed.
+
+TWELVE SCALES
+- Whole book, half book, quarter book.
+- 20, 10, 5, 4, 3, 2, 1, 1/2, 1/4 page-equivalents.
+- Page-equivalents assume 604 pages and equal-length text units.
+- These are not actual printed page boundaries because the source is verse text.
+
+PROBABILITY PROFILE FOR A SCALE
+- Compute a probability vector for each segment.
+- The scale profile is the unweighted mean of the vectors of complete segments.
+- A final incomplete page-sized segment is retained in detailed data and histograms,
+  but excluded from the representative mean profile to avoid giving a short remainder
+  the same weight as a complete segment.
+
+DIFFERENCE METRICS
+- Total Variation Distance (TVD) = 0.5 * sum(abs(P_i - Q_i)).
+- TVD percent = TVD * 100. A value of 0 means identical distributions.
+- RMSE is also reported as a secondary per-letter difference measure.
+- Pairwise differences compare the mean probability profiles of every pair of scales.
+- Difference-from-whole compares each scale profile with the whole-book profile.

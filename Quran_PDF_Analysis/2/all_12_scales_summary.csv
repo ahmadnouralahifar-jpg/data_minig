@@ -1,0 +1,13 @@
+﻿scale,scale_id,number_of_segments,complete_segments,min_letters_per_segment,max_letters_per_segment,last_incomplete_segment_letters
+کل قرآن,whole_book,1,1,332837,332837,0
+نصف کتاب,half_book,2,2,166418,166419,0
+یک‌چهارم کتاب,quarter_book,4,4,83209,83210,0
+۲۰ صفحه,20_pages,31,30,2205,11022,2205
+۱۰ صفحه,10_pages,61,60,2205,5511,2205
+۵ صفحه,5_pages,121,120,2205,2756,2205
+۴ صفحه,4_pages,151,151,2204,2205,0
+۳ صفحه,3_pages,202,201,552,1654,552
+۲ صفحه,2_pages,302,302,1102,1103,0
+۱ صفحه,1_page,604,604,551,552,0
+نصف صفحه,half_page,1208,1208,275,276,0
+یک‌چهارم صفحه,quarter_page,2416,2416,137,138,0
